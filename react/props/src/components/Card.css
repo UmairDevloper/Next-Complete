@@ -1,0 +1,102 @@
+.parent{
+    width: 300px;
+    height: 400px;
+    background: #ccc;
+    margin: 40px 25px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.top{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px;
+    margin-top: 30px;
+
+}
+
+.top img{
+    width: 30px;
+    height: 30px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.top button {
+    padding: 2px 3px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.center {
+    padding: 0px 10px;
+    margin-top: 50px;
+}
+
+#comp-name {
+    display: flex;
+}
+
+#comp-name h4{
+    font-size: large;
+    color: black;
+}
+
+#comp-name span{
+    font-size: medium;
+    font-weight: 300;
+    padding: 0 5px;
+    margin: 3px;
+    border: 1px solid #7f7878;
+    background-color: #7f7878;
+    color: #ccc;
+    border-radius: 5px;
+    border: none;
+}
+
+#job-title{
+    font-size:larger;
+    color: black;
+}
+
+#job-type{
+    display: flex;
+}
+
+#job-type span{
+    font-size: medium;
+    font-weight: 300;
+    padding: 0 5px;
+    margin: 3px;
+    border: 1px solid #7f7878;
+    background-color: #7f7878;
+    color: #ccc;
+    border-radius: 5px;
+    border: none;
+}
+
+.bottom{
+    padding: 0px 10px;
+    margin-top: 130px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#salary h3{
+    font-size: larger;
+    color: black;
+}
+
+#salary span{
+    width: 10px;
+    font-size: medium;
+    color: black;
+}
+
+.bottom button{
+    padding: 1px 3px;
+    border-radius: 5px;
+    border: none;
+}
